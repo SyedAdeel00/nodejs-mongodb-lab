@@ -14,7 +14,7 @@
              |
         -------------
         |           |
-     UsersDB     ProductsDB
+     CollectionsA     CollectionsB
         |           |
      --------    --------
      |      |    |      |
@@ -32,8 +32,15 @@
 
  - CAP Theorem
 
+  - Definition: CAP theorem says a database can guarantee only 2 out of 3 things: Consistency, Availability and Partition Tolerance.
+  - When does it happen? When there is a network connection problem between nodes and one or more nodes become isolated.
+  - What happens? We have to choose between Consistency (correct data) and Availability (always responding to requests).
+
  - High - Availablity: replication
+  - Keeping copies of the same data on multiple servers so if one fails, another can work.
 
  - Consistency : read and write concerns 
+  - Making sure data is saved and read correctly.
 
  - Scaling : sharding 
+  - Dividing data across multiple servers so they can handle more data and traffic.
