@@ -1,0 +1,39 @@
+# MongoDb Architecture
+
+ - Architecture
+ - Heiarchy :
+                    MONGODB
+                      |
+                   CLUSTER
+                      |
+             -------------------
+             |        |        |
+           NODE 1   NODE 2   NODE 3
+             |
+         DATABASES
+             |
+        -------------
+        |           |
+     UsersDB     ProductsDB
+        |           |
+     --------    --------
+     |      |    |      |
+   Users  Orders Products Reviews
+     |      |    |      |
+   Docs   Docs  Docs   Docs
+    
+    - MongoDB    - NoSQL database system.
+    - Cluster    - A group of nodes working together.
+    - Node       - An individual server that stores or manages data.
+    - Database   - A container that holds collections.
+    - Collection - A group of related documents.
+    - Document   - An individual record containing data.
+
+
+ - CAP Theorem
+
+ - High - Availablity: replication
+
+ - Consistency : read and write concerns 
+
+ - Scaling : sharding 
